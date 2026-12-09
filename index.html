@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AISMI | Academia Interdisciplinaria de Salud Mental Integral — Posgrados 2027</title>
+<meta name="description" content="Formación de posgrado en salud mental, cohorte 2027: Salud Mental Perinatal, Familias y Crianzas, y Desarrollo Integral de las Infancias y Clínica de la Niñez.">
+<meta name="theme-color" content="#670e80">
+<meta property="og:type" content="website">
+<meta property="og:title" content="AISMI | Academia Interdisciplinaria de Salud Mental Integral — Posgrados 2027">
+<meta property="og:description" content="Formación de posgrado en salud mental, cohorte 2027: Salud Mental Perinatal, Familias y Crianzas, y Desarrollo Integral de las Infancias y Clínica de la Niñez.">
+<meta property="og:image" content="compartir.jpg">
+<link rel="icon" href="emblema-aismi.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --violeta:#670e80; --violeta-osc:#4a0a5c; --violeta-claro:#f5eef8; --lila:#e7d6ee;
+    --texto:#2a2230; --suave:#5d5363; --fondo:#fffdfb; --borde:#e9e1ec;
+    --radio:18px; --ancho:1120px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth;scroll-padding-top:84px}
+  body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--texto);background:var(--fondo);line-height:1.65;font-size:17px}
+  img{max-width:100%;display:block}
+  a{color:var(--violeta)}
+  h1,h2,h3,h4{font-family:Fraunces,Georgia,serif;font-weight:600;line-height:1.2;color:var(--violeta-osc);margin:0 0 .6em}
+  h1{font-size:clamp(2rem,4.5vw,3.3rem)}
+  h2{font-size:clamp(1.7rem,3.2vw,2.4rem)}
+  h3{font-size:1.4rem}
+  h4{font-size:1.1rem;font-family:Inter,sans-serif;text-transform:uppercase;letter-spacing:.06em;color:var(--violeta)}
+  p{margin:0 0 1em}
+  .contenedor{max-width:var(--ancho);margin:0 auto;padding:0 24px}
+  .seccion{padding:88px 0}
+  .seccion.alt{background:var(--violeta-claro)}
+  .intro{max-width:760px;color:var(--suave);font-size:1.1rem}
+  .etiqueta{display:inline-block;font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--violeta);background:var(--lila);padding:6px 12px;border-radius:999px;margin-bottom:18px}
+
+  .saltar{position:absolute;left:-999px;top:8px;background:#fff;padding:8px 14px;z-index:100}
+  .saltar:focus{left:8px}
+
+  /* Botones */
+  .boton{display:inline-block;background:var(--violeta);color:#fff;text-decoration:none;font-weight:600;padding:14px 26px;border-radius:999px;transition:background .2s,transform .2s;text-align:center}
+  .boton:hover{background:var(--violeta-osc);transform:translateY(-1px)}
+  .boton.secundario{background:transparent;color:var(--violeta);border:2px solid var(--violeta)}
+  .boton.secundario:hover{background:var(--violeta);color:#fff}
+  .boton.chico{padding:10px 18px;font-size:.92rem;white-space:nowrap}
+
+  /* Encabezado */
+  header{position:sticky;top:0;z-index:50;background:rgba(255,253,251,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--borde)}
+  .barra{display:flex;align-items:center;justify-content:space-between;gap:20px;height:72px}
+  .marca{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:Fraunces,serif;font-weight:600;font-size:1.4rem;color:var(--violeta)}
+  .marca img{height:42px;width:auto}
+  nav ul{list-style:none;display:flex;gap:22px;margin:0;padding:0}
+  nav a{white-space:nowrap;text-decoration:none;color:var(--texto);font-weight:500;font-size:.95rem}
+  nav a:hover{color:var(--violeta)}
+  .menu-movil{display:none}
+  @media (max-width:1100px){
+    nav.escritorio,.barra > .boton{display:none}
+    .menu-movil{display:block;position:relative}
+    .menu-movil summary{list-style:none;cursor:pointer;font-weight:600;color:var(--violeta);border:2px solid var(--violeta);border-radius:999px;padding:8px 16px}
+    .menu-movil summary::-webkit-details-marker{display:none}
+    .menu-movil ul{position:absolute;right:0;top:52px;background:#fff;border:1px solid var(--borde);border-radius:14px;box-shadow:0 12px 30px rgba(74,10,92,.15);list-style:none;margin:0;padding:12px;min-width:230px}
+    .menu-movil li a{display:block;padding:10px 12px;text-decoration:none;color:var(--texto);border-radius:8px}
+    .menu-movil li a:hover{background:var(--violeta-claro)}
+  }
+
+  /* Hero */
+  .hero{padding:80px 0 72px;background:linear-gradient(160deg,#fff 0%,var(--violeta-claro) 100%)}
+  .hero-grilla{display:grid;grid-template-columns:1.3fr .9fr;gap:56px;align-items:center}
+  .hero p.bajada{font-size:1.18rem;color:var(--suave);max-width:620px}
+  .hero-logo{background:#fff;border-radius:28px;padding:36px;box-shadow:0 20px 50px rgba(74,10,92,.12)}
+  @media (max-width:860px){.hero-grilla{grid-template-columns:1fr}.hero-logo{max-width:340px}}
+
+  .mision{padding:64px 0;border-bottom:1px solid var(--borde)}
+  .mision .contenedor{display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .mision p{font-size:1.08rem;color:var(--suave)}
+  .mision p:first-child{font-family:Fraunces,serif;font-size:1.35rem;color:var(--violeta-osc);line-height:1.45}
+  @media (max-width:860px){.mision .contenedor{grid-template-columns:1fr}}
+
+  /* Tarjetas */
+  .dos{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin:40px 0}
+  @media (max-width:860px){.dos{grid-template-columns:1fr}}
+  .tarjeta{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:34px;display:flex;flex-direction:column;box-shadow:0 6px 24px rgba(74,10,92,.06)}
+  .tarjeta p{color:var(--suave)}
+  .tarjeta .boton{margin-top:auto;align-self:flex-start}
+  .centrado{text-align:center}
+
+  .texto-largo{max-width:820px}
+  .texto-largo p{color:var(--suave)}
+  .destacado{font-family:Fraunces,serif;font-size:1.3rem;color:var(--violeta-osc);border-left:4px solid var(--violeta);padding-left:22px;margin-top:28px}
+
+  /* Programas */
+  .programa{background:#fff;border-radius:24px;padding:48px;margin-top:40px;border:1px solid var(--borde);display:grid;grid-template-columns:1.25fr 1fr;gap:48px}
+  .programa .numero{font-weight:600;color:var(--violeta);letter-spacing:.08em;text-transform:uppercase;font-size:.85rem}
+  .programa p{color:var(--suave)}
+  .incluye{background:var(--violeta-claro);border-radius:var(--radio);padding:30px}
+  .incluye ul{margin:0 0 24px;padding:0;list-style:none}
+  .incluye li{padding:9px 0 9px 30px;position:relative;border-bottom:1px solid var(--lila)}
+  .incluye li:last-child{border-bottom:0}
+  .incluye li::before{content:"";position:absolute;left:4px;top:17px;width:10px;height:10px;border-radius:50%;background:var(--violeta)}
+  @media (max-width:860px){.programa{grid-template-columns:1fr;padding:30px}}
+
+  /* Diferenciales */
+  .grilla-dif{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:40px}
+  @media (max-width:960px){.grilla-dif{grid-template-columns:1fr 1fr}}
+  @media (max-width:640px){.grilla-dif{grid-template-columns:1fr}}
+  .dif{background:#fff;border-radius:var(--radio);padding:30px;border-top:4px solid var(--violeta)}
+  .dif h3{font-size:1.18rem}
+  .dif p{color:var(--suave);font-size:.97rem}
+  .cierre-dif{max-width:780px;margin:48px auto 24px;text-align:center;font-family:Fraunces,serif;font-size:1.3rem;color:var(--violeta-osc)}
+
+  /* Preguntas frecuentes */
+  .faq-grupo{margin-top:40px}
+  .faq-grupo > h3{font-size:1.15rem;font-family:Inter,sans-serif;color:var(--violeta);text-transform:uppercase;letter-spacing:.06em}
+  details.faq{background:#fff;border:1px solid var(--borde);border-radius:14px;margin-bottom:12px}
+  details.faq summary{cursor:pointer;padding:20px 56px 20px 24px;font-weight:600;list-style:none;position:relative}
+  details.faq summary::-webkit-details-marker{display:none}
+  details.faq summary::after{content:"+";position:absolute;right:24px;top:14px;font-size:1.6rem;color:var(--violeta);transition:transform .2s}
+  details.faq[open] summary::after{transform:rotate(45deg)}
+  details.faq .respuesta{padding:0 24px 20px;color:var(--suave)}
+
+  /* Contacto */
+  .contacto{background:var(--violeta);color:#fff;text-align:center}
+  .contacto h2,.contacto h3{color:#fff}
+  .contacto p{color:#f0e4f5;max-width:760px;margin-left:auto;margin-right:auto}
+  .contacto .opciones{display:flex;gap:18px;justify-content:center;flex-wrap:wrap;margin-top:28px}
+  .contacto .boton{background:#fff;color:var(--violeta)}
+  .contacto .boton:hover{background:var(--lila)}
+
+  /* Plantel docente */
+  .directora{display:grid;grid-template-columns:200px 1fr;gap:36px;align-items:start;background:#fff;border:1px solid var(--borde);border-radius:24px;padding:36px;margin-top:28px}
+  .directora img{width:200px;height:200px;border-radius:50%;object-fit:cover;border:5px solid var(--lila)}
+  .directora .cargo{font-weight:600;color:var(--violeta);text-transform:uppercase;letter-spacing:.06em;font-size:.82rem;margin-bottom:4px}
+  .directora h3{margin-bottom:.4em}
+  .directora p{color:var(--suave);font-size:.98rem}
+  @media (max-width:760px){.directora{grid-template-columns:1fr;padding:28px;text-align:left}.directora img{width:150px;height:150px}}
+  .subtitulo-docentes{margin-top:56px}
+  .grilla-docentes{list-style:none;padding:0;margin-bottom:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:20px}
+  .docente{background:#fff;border:1px solid var(--borde);border-left:4px solid var(--violeta);border-radius:12px;padding:16px 20px}
+  .docente strong{color:var(--violeta-osc);font-weight:600}
+  .docente span{color:var(--suave);font-size:.92rem}
+
+  footer{background:var(--violeta-osc);color:#e9dcef;padding:48px 0;font-size:.95rem}
+  footer .contenedor{display:flex;justify-content:space-between;gap:32px;flex-wrap:wrap;align-items:center}
+  footer a{color:#fff}
+  footer ul{list-style:none;margin:0;padding:0}
+  footer .marca{color:#fff}
+  footer .marca img{background:#fff;border-radius:10px;padding:4px}
+</style>
+</head>
+<body>
+
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+
+<header>
+  <div class="contenedor barra">
+    <a class="marca" href="#inicio"><img src="emblema-aismi.webp" alt="" onerror="this.remove()">AISMI</a>
+    <nav class="escritorio" aria-label="Menú">
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#academia">La academia</a></li>
+        <li><a href="#posgrados">Posgrados</a></li>
+        <li><a href="#diferenciales">Diferenciales</a></li>
+        <li><a href="#plantel">Docentes</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton chico" href="mailto:academia.saludmentalintegral@gmail.com?subject=Quiero%20recibir%20informaci%C3%B3n%20sobre%20los%20posgrados%202027">Pedir información</a>
+    <details class="menu-movil">
+      <summary>Menú</summary>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#academia">La academia</a></li>
+        <li><a href="#posgrados">Posgrados</a></li>
+        <li><a href="#diferenciales">Diferenciales</a></li>
+        <li><a href="#plantel">Docentes</a></li>
+        <li><a href="#preguntas">Preguntas frecuentes</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+        <li><a href="mailto:academia.saludmentalintegral@gmail.com?subject=Quiero%20recibir%20informaci%C3%B3n%20sobre%20los%20posgrados%202027">Pedir información</a></li>
+      </ul>
+    </details>
+  </div>
+</header>
+
+<main id="contenido">
+
+  <!-- ===== INICIO ===== -->
+  <section class="hero" id="inicio">
+    <div class="contenedor hero-grilla">
+      <div>
+        <span class="etiqueta">Academia Interdisciplinaria de Salud Mental Integral. Formación de posgrado, cohorte 2027.</span>
+        <h1>Formación de vanguardia y excelencia académica para transformar tu práctica profesional.</h1>
+        <p class="bajada">Profundizá tus conocimientos, incorporá nuevos recursos y herramientas y desarrollá habilidades y competencias para intervenir en los desafíos contemporáneos de la salud mental.</p>
+        <a class="boton" href="#posgrados">Conocé los posgrados 2027</a>
+      </div>
+      <div class="hero-logo">
+        <img src="logo-aismi.webp" alt="AISMI — Academia Interdisciplinaria de Salud Mental Integral" onerror="this.parentNode.remove()">
+      </div>
+    </div>
+  </section>
+
+  <section class="mision">
+    <div class="contenedor">
+      <p>En AISMI integramos actualización científica, formación interdisciplinaria, entrenamiento clínico de vanguardia, aplicación de técnicas específicas, investigación y experiencias de aprendizaje aplicado, desde una perspectiva integral, situada, de género y derechos humanos.</p>
+      <p>Articulamos el conocimiento con la experiencia profesional, el pensamiento crítico y el trabajo sociocomunitario, reconociendo la incidencia de las condiciones sociales, culturales e institucionales en la salud mental y en las posibilidades de acceso al cuidado.</p>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <div class="contenedor">
+      <h2>Dos formaciones, una propuesta integral</h2>
+      <p class="intro">Elegí la formación que impulse tu desarrollo personal y acompañe tus objetivos en esta nueva etapa.</p>
+      <div class="dos">
+        <article class="tarjeta">
+          <h3>Posgrado en Salud Mental Perinatal, Familias y Crianzas</h3>
+          <p>Profundizá en uno de los campos más complejos y actuales de la salud mental contemporánea. Integrá evidencia científica, perspectivas interdisciplinarias y herramientas específicas para fortalecer tus intervenciones clínicas y sociocomunitarias. Una formación con perspectiva de género y derechos humanos que aborda los procesos reproductivos, las maternidades, las paternidades y las crianzas en su diversidad, reconociendo la incidencia de las desigualdades, las violencias y las condiciones de vida en la salud mental y las experiencias de cuidado.</p>
+          <a class="boton secundario" href="#perinatal">Descubrí el posgrado</a>
+        </article>
+        <article class="tarjeta">
+          <h3>Posgrado en Desarrollo Integral de las Infancias y Clínica de la Niñez</h3>
+          <p>Profundizá en el desarrollo integral infantil desde una perspectiva interdisciplinaria que articula aportes de la psicología, la pediatría, la psiquiatría, la terapia ocupacional, la nutrición, el derecho y otras disciplinas relevantes. Incorporá conocimientos científicos actualizados, herramientas de evaluación y diagnóstico tanto como estrategias de intervención y tratamiento desde un enfoque de derechos, género y diversidad, contemplando la singularidad de sus trayectorias, sus vínculos y los contextos familiares, sociales e institucionales que atraviesan su desarrollo.</p>
+          <a class="boton secundario" href="#infancias">Descubrí el posgrado</a>
+        </article>
+      </div>
+      <p class="centrado"><a class="boton" href="mailto:academia.saludmentalintegral@gmail.com?subject=Quiero%20recibir%20informaci%C3%B3n%20sobre%20los%20posgrados%202027">Quiero recibir información sobre los posgrados 2027</a></p>
+    </div>
+  </section>
+
+  <!-- ===== LA ACADEMIA ===== -->
+  <section class="seccion alt" id="academia">
+    <div class="contenedor texto-largo">
+      <span class="etiqueta">La academia</span>
+      <h2>Formación de excelencia para los desafíos contemporáneos de la salud mental</h2>
+      <p>La complejidad de los desafíos actuales en salud mental exige profesionales capaces de integrar evidencia científica, pensamiento crítico, criterio clínico y perspectiva sociocomunitaria para comprender situaciones complejas y desarrollar intervenciones rigurosas, contextualizadas y centradas en las personas.</p>
+      <p>Entendemos que la salud mental no puede comprenderse por fuera de las condiciones sociales, económicas, culturales e institucionales en las que transcurre la vida de quienes acompañamos. Por eso, la perspectiva de género y derechos humanos constituye un eje transversal de nuestras propuestas formativas: permite reconocer cómo las desigualdades, las relaciones de poder, las violencias y las barreras de acceso a las garantías inciden en los procesos de salud, enfermedad y cuidado, y de qué modo ello plantea desafíos específicos para las prácticas profesionales.</p>
+      <p>AISMI —Academia Interdisciplinaria de Salud Mental Integral— nace con el propósito de contribuir a la formación de profesionales mediante experiencias académicas de alto nivel que articulan conocimiento actualizado, abordajes interdisciplinarios y herramientas aplicadas para fortalecer el ejercicio profesional.</p>
+      <p>Nuestras propuestas integran la producción científica contemporánea, el intercambio con especialistas, el análisis de situaciones reales y el desarrollo de habilidades y competencias para la evaluación, la detección temprana, la toma de decisiones, el abordaje y la intervención en distintos ámbitos de la salud mental.</p>
+      <p>En articulación con AISMP ONG, conectamos la formación con la atención psicoterapéutica, la investigación y el trabajo sociocomunitario, promoviendo un diálogo permanente entre el mundo educativo y las necesidades concretas de las personas, las familias y las comunidades de Argentina y Latinoamérica.</p>
+      <p class="destacado">Porque la excelencia profesional no reside únicamente en lo que sabemos, sino también en nuestra capacidad para comprender críticamente las realidades en las que intervenimos, fundamentar nuestras decisiones y desarrollar prácticas rigurosas, éticas y comprometidas con los derechos de las personas y las comunidades.</p>
+    </div>
+  </section>
+
+  <!-- ===== POSGRADOS ===== -->
+  <section class="seccion" id="posgrados">
+    <div class="contenedor">
+      <span class="etiqueta">Posgrados 2027</span>
+      <h2>Elegí tu recorrido formativo</h2>
+      <p class="intro">¿En qué campo querés profundizar?</p>
+
+      <article class="programa" id="perinatal">
+        <div>
+          <p class="numero">Formación 01</p>
+          <h3>Salud Mental Perinatal, Familias y Crianzas</h3>
+          <p>Una propuesta de formación especializada para profesionales que buscan profundizar en la salud mental reproductiva, perinatal y familiar, comprendiendo los procesos vinculados a la búsqueda de embarazo, gestación, parto, puerperio, lactancia y crianza.</p>
+          <p>Desde una perspectiva integral, interdisciplinaria, de género y derechos humanos, abordamos la diversidad de experiencias reproductivas y familiares, las desigualdades, la organización social de los cuidados y las condiciones de vida que inciden en la salud mental. La propuesta articula la última evidencia científica, conocimientos clínicos contemporáneos y recursos específicos para fortalecer las competencias profesionales en evaluación, detección temprana, prevención, acompañamiento e intervención clínica y sociocomunitaria.</p>
+        </div>
+        <div class="incluye">
+          <h4>Tu recorrido incluye</h4>
+          <ul>
+            <li>22 módulos teórico-prácticos.</li>
+            <li>Incorporación a la Red de Atención Psicológica Perinatal (RAP), de forma rentada.</li>
+            <li>DAPSIT: dispositivo de simulación clínica de alta fidelidad.</li>
+            <li>Prácticas institucionales supervisadas sociocomunitarias.</li>
+            <li>Conferencias interdisciplinarias.</li>
+            <li>Laboratorio de Integración, Aplicación y Razonamiento Clínico.</li>
+            <li>Espacios de supervisión y co-visión.</li>
+          </ul>
+          <a class="boton" href="posgrado-salud-mental-perinatal-2027.pdf" target="_blank" rel="noopener">Quiero conocer el posgrado en Salud Mental Perinatal <span class="sr">(PDF)</span></a>
+        </div>
+      </article>
+
+      <article class="programa" id="infancias">
+        <div>
+          <p class="numero">Formación 02</p>
+          <h3>Desarrollo Integral de las Infancias y Clínica de la Niñez</h3>
+          <p>Una propuesta de formación especializada que busca trascender los abordajes tradicionales, integrando aportes de la psicología, la pediatría, la psiquiatría, la puericultura, la terapia ocupacional, el derecho, la neurología y otras disciplinas para comprender el desarrollo infantil y la clínica de la niñez en toda su complejidad.</p>
+          <p>Desde una perspectiva integral e interdisciplinaria, reconocemos a niñas y niños como sujetos de derechos, considerando la singularidad de sus trayectorias, los vínculos tempranos, las condiciones de crianza y la incidencia de los contextos familiares, sociales e institucionales en su desarrollo y salud mental.</p>
+          <p>La propuesta articula evidencia científica, evaluación y diagnóstico, estrategias clínicas, prevención y promoción de la salud, brindando técnicas específicas para construir intervenciones fundamentadas, respetuosas de la singularidad y sensibles a las necesidades de lo infantojuvenil en sus distintos contextos.</p>
+        </div>
+        <div class="incluye">
+          <h4>Tu recorrido incluye</h4>
+          <ul>
+            <li>21 módulos teórico-prácticos.</li>
+            <li>Incorporación a la Red de Atención Psicológica Infantojuvenil (RAPi), de forma rentada.</li>
+            <li>Espacios de supervisión y co-visión.</li>
+            <li>Conferencias interdisciplinarias.</li>
+            <li>Bibliografía especializada.</li>
+            <li>Jornadas institucionales de intercambio de experiencias clínicas y territoriales.</li>
+          </ul>
+          <a class="boton" href="posgrado-infancias-clinica-de-la-ninez-2027.pdf" target="_blank" rel="noopener">Quiero conocer el posgrado en Infancias y Clínica de la Niñez <span class="sr">(PDF)</span></a>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ===== DIFERENCIALES ===== -->
+  <section class="seccion alt" id="diferenciales">
+    <div class="contenedor">
+      <span class="etiqueta">Diferenciales</span>
+      <h2>Nuestros diferenciales</h2>
+      <p class="intro">En AISMI concebimos la formación como una experiencia que va más allá de la actualización teórica. Integramos conocimiento científico, perspectivas interdisciplinarias, desarrollo personal, herramientas concretas, recursos clínicos y experiencias diversas vinculadas con el ejercicio profesional para formar especialistas capaces de comprender la complejidad e intervenir con criterio, fundamento, ética y sensibilidad.</p>
+      <div class="grilla-dif">
+        <div class="dif">
+          <h3>Actualización científica de alto nivel</h3>
+          <p>Contenidos especializados, bibliografía actualizada y aportes de referentes nacionales e internacionales con experiencia en distintos campos de la salud mental.</p>
+        </div>
+        <div class="dif">
+          <h3>Interdisciplina que amplía la mirada</h3>
+          <p>Integramos saberes y marcos conceptuales de distintas disciplinas para enriquecer la comprensión de las personas, sus vínculos y contextos, ampliando las posibilidades de evaluación, acompañamiento e intervención.</p>
+        </div>
+        <div class="dif">
+          <h3>Del conocimiento a la intervención</h3>
+          <p>Promovemos el desarrollo de habilidades y competencias específicas para fortalecer el razonamiento clínico, analizar situaciones complejas, fundamentar la toma de decisiones y construir estrategias de intervención acordes con las necesidades de cada situación.</p>
+        </div>
+        <div class="dif">
+          <h3>Entrenamiento experiencial, simulación clínica y aprendizaje en entornos seguros</h3>
+          <p>Conferencias especializadas, encuentros teórico-clínicos, laboratorios de aprendizaje y dispositivos de simulación en salud mental que integran el conocimiento científico con la experiencia práctica. A través del análisis de casos, viñetas clínicas, situaciones simuladas y ejercicios de toma de decisiones, proponemos experiencias de entrenamiento en entornos de alta fidelidad, diseñados para explorar alternativas de intervención, desarrollar competencias profesionales y fortalecer el razonamiento clínico. Todo ello en espacios de seguridad psicológica que favorecen la participación activa, la reflexión sobre la propia práctica, el aprendizaje a partir de la experiencia y la construcción colectiva de conocimientos.</p>
+        </div>
+        <div class="dif">
+          <h3>Práctica profesional, supervisión y articulación con redes de atención</h3>
+          <p>Una propuesta que conecta la formación con dispositivos especializados de prevención, promoción y tratamiento en salud mental. A través de oportunidades de participación en redes profesionales y escenarios de intervención, se promueve el desarrollo de competencias en la práctica, con instancias de supervisión y acompañamiento orientadas a fortalecer el criterio clínico, revisar las intervenciones y enriquecer la toma de decisiones profesionales.</p>
+        </div>
+        <div class="dif">
+          <h3>Formación situada, compromiso sociocomunitario y supervisión de las intervenciones</h3>
+          <p>Entendemos que las intervenciones en salud mental requieren reconocer las condiciones de vida, las redes de cuidado, los recursos disponibles y las desigualdades que atraviesan a las personas y comunidades. En articulación con AISMP ONG, vinculamos la formación académica con la atención, la investigación y el trabajo territorial, promoviendo prácticas profesionales sensibles a los contextos, orientadas a la prevención, la promoción de la salud y la ampliación del acceso al cuidado.</p>
+        </div>
+        <div class="dif">
+          <h3>Perspectiva integral, de género y derechos humanos</h3>
+          <p>Integramos transversalmente las perspectivas de salud integral, género, diversidad y derechos humanos como dimensiones fundamentales para comprender los procesos de salud mental y orientar las prácticas profesionales. Promovemos una mirada crítica sobre las desigualdades, las violencias y las condiciones sociales e institucionales que atraviesan las experiencias de las personas y sus posibilidades de acceso al cuidado. Formamos profesionales capaces de reconocer estas dimensiones en la evaluación, el diagnóstico y la intervención, desarrollando prácticas éticas, situadas, respetuosas de las singularidades y comprometidas con la garantía de derechos.</p>
+        </div>
+      </div>
+      <p class="cierre-dif">Dos campos de especialización. Una misma apuesta por la excelencia: integrar conocimiento, experiencia y compromiso profesional para ampliar las posibilidades de comprender e intervenir.</p>
+      <p class="centrado"><a class="boton" href="mailto:academia.saludmentalintegral@gmail.com?subject=Quiero%20recibir%20informaci%C3%B3n%20sobre%20los%20posgrados%202027">Quiero recibir información sobre los posgrados 2027</a></p>
+    </div>
+  </section>
+
+  <!-- ===== PLANTEL DOCENTE ===== -->
+  <section class="seccion" id="plantel">
+    <div class="contenedor">
+      <span class="etiqueta">Plantel docente</span>
+      <h2>Quiénes enseñan en AISMI</h2>
+
+      <article class="directora">
+        <img src="natalia-diaz-juszkiewicz.webp" alt="Natalia Diaz Juszkiewicz">
+        <div>
+          <p class="cargo">Directora</p>
+          <h3>Mg. Natalia Diaz Juszkiewicz</h3>
+          <p>Doctoranda en Ciencias de la Salud (FHAB). Mgter. en Educación (UNQ). Especializada en Salud Mental Reproductiva, Perinatal, Infantojuvenil y Familiar (IESMP; APSA; UBA; AASM). Diplomada Superior en Gestión Educativa (UTN). Lic. en Psicología (UBA). Asesora en Lactancia, Educadora Menstrual y Doula. Co-fundadora de la Asociación Interdisciplinaria de Salud Mental Perinatal. Experta y par evaluadora en CONEAU. Vicedirectora de la carrera de Psicología (FHAB). Docente de Posgrado y Grado (UNL, IUCS, UBA, UNPAZ) tanto como de diversos colegios de profesionales. Directora de proyectos de Extensión e Investigación. Jurado de Tesis (UBA, UCASAL). Supervisora y Psicóloga Clínica. Consultora externa de instituciones públicas, privadas y del tercer sector. Compiladora y autora del libro «Salud Mental Perinatal: abordajes desde la perspectiva de géneros y el enfoque de DDHH».</p>
+        </div>
+      </article>
+
+      <article class="directora">
+        <img src="romina-loiacono.webp" alt="Romina Loiacono">
+        <div>
+          <p class="cargo">Directora</p>
+          <h3>Lic. Romina Loiacono</h3>
+          <p>Lic. en Psicología (UBA). Maestranda en Género, Sociedad y Políticas (FLACSO). Especializada en Violencia Familiar y de Género (UBA) y en Salud Mental Perinatal (Instituto Europeo de Salud Mental Perinatal). Diplomada en Duelo (IPPC) y con formación en Psicología Comunitaria (UBA). Co-fundadora de la Asociación Interdisciplinaria de Salud Mental Perinatal, ONG (AISMP). Docente en Facultad de Psicología - UBA. Profesora Adjunta en Fundación Barceló. Capacitadora en materia de géneros, violencias de género y salud mental perinatal. Supervisora clínica en temas de salud mental perinatal y violencias basadas en el género. Coordinadora de la Unidad de Asistencia a las Víctimas de Violencia de Género o Discriminación por Orientación Sexual o Identidad de Género de la Facultad de Psicología (UBA). Compiladora y autora del libro «Salud Mental Perinatal: abordajes desde la perspectiva de géneros y el enfoque de DDHH».</p>
+        </div>
+      </article>
+
+      <h3 class="subtitulo-docentes">Docentes</h3>
+      <ul class="grilla-docentes">
+        <li class="docente"><span>Dra.</span> <strong>Milagros Méndez Rivas</strong></li>
+        <li class="docente"><span>Dra.</span> <strong>Sabrina Critzmann</strong></li>
+        <li class="docente"><span>Dr.</span> <strong>Matías González</strong></li>
+        <li class="docente"><span>Dra.</span> <strong>Guillermina Olavarría</strong></li>
+        <li class="docente"><span>Dr.</span> <strong>Fernando Russo</strong></li>
+        <li class="docente"><span>Dra.</span> <strong>Yanina Alterweiger</strong></li>
+        <li class="docente"><span>Mgter.</span> <strong>Sofía Barros Méndez</strong></li>
+        <li class="docente"><span>Esp.</span> <strong>Pamela Rossi</strong></li>
+        <li class="docente"><span>Esp.</span> <strong>Gregorio Traverso</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Matías Criado</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Luciana Cambiasso</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Magalí Valdivia</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Celeste Campano</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Agostina Giraldez</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Lucía Fanin</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Rocío Peluso</strong></li>
+        <li class="docente"><span>Lic.</span> <strong>Antonella De Zan</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== PREGUNTAS FRECUENTES ===== -->
+  <section class="seccion" id="preguntas">
+    <div class="contenedor texto-largo">
+      <span class="etiqueta">Preguntas frecuentes</span>
+      <h2>Preguntas frecuentes</h2>
+
+      <div class="faq-grupo">
+        <h3>Sobre las formaciones</h3>
+        <details class="faq"><summary>¿Puedo inscribirme en los dos posgrados?</summary>
+          <div class="respuesta"><p>Sí. Podés solicitar información sobre ambas propuestas y evaluar cuál se ajusta mejor a tus intereses, tu recorrido profesional y tus objetivos de formación. Cada posgrado cuenta con un programa específico y un recorrido académico propio.</p></div></details>
+        <details class="faq"><summary>¿En qué se diferencian las dos formaciones?</summary>
+          <div class="respuesta"><p>El Posgrado en Salud Mental Perinatal, Familias y Crianzas profundiza en los procesos reproductivos, perinatales, familiares y de crianza, desde una perspectiva integral, interdisciplinaria, de género y derechos humanos.</p><p>El Posgrado en Desarrollo Integral de las Infancias y Clínica de la Niñez se centra en el desarrollo infantil, los vínculos tempranos, la evaluación y la clínica de la niñez, desde una perspectiva interdisciplinaria, basada en la última evidencia en la materia, integrando aportes de distintas disciplinas y herramientas tanto como técnicas específicas para la práctica profesional.</p></div></details>
+        <details class="faq"><summary>¿A quiénes están dirigidos los posgrados?</summary>
+          <div class="respuesta"><p>Ambas propuestas están orientadas a estudiantes avanzados, profesionales y otros perfiles vinculados con sus respectivos campos de intervención. Los requisitos específicos y las condiciones de acceso pueden variar según la formación y la trayectoria académica de cada postulante. Consultanos para conocer si tu perfil se ajusta a la propuesta que te interesa.</p></div></details>
+      </div>
+
+      <div class="faq-grupo">
+        <h3>Sobre la modalidad y la experiencia formativa</h3>
+        <details class="faq"><summary>¿Cómo se cursa?</summary>
+          <div class="respuesta"><p>Las propuestas integran encuentros sincrónicos virtuales y diferentes experiencias de aprendizaje complementarias. La organización, los días y horarios de cursada y las actividades específicas se informarán en los cronogramas correspondientes a la cohorte 2027.</p></div></details>
+        <details class="faq"><summary>¿La formación incluye solamente contenidos teóricos?</summary>
+          <div class="respuesta"><p>No. La propuesta articula actualización científica, módulos teórico-prácticos, bibliografía especializada, conferencias interdisciplinarias y experiencias de aprendizaje aplicado. Según el posgrado y el perfil de cada participante, también contempla dispositivos específicos de entrenamiento, prácticas y espacios de supervisión.</p></div></details>
+        <details class="faq"><summary>¿Qué es el DAPSIT?</summary>
+          <div class="respuesta"><p>Es un dispositivo de simulación clínica de alta fidelidad desarrollado en AISMI para entrenar competencias profesionales en salud mental. Permite trabajar con situaciones simuladas en un entorno seguro, practicar la toma de decisiones y recibir retroalimentación especializada antes de trasladar los aprendizajes a escenarios de intervención.</p></div></details>
+        <details class="faq"><summary>¿Qué son los espacios de supervisión y co-visión?</summary>
+          <div class="respuesta"><p>Son instancias de intercambio y análisis profesional que permiten revisar situaciones de intervención, reflexionar sobre las decisiones clínicas y construir estrategias de abordaje con el acompañamiento de profesionales con experiencia. Estos espacios son exclusivos para los/as profesionales que se incorporan a la Red de Atención Psicológica de AISMP ONG.</p></div></details>
+      </div>
+
+      <div class="faq-grupo">
+        <h3>Sobre las prácticas y la vinculación profesional</h3>
+        <details class="faq"><summary>¿Voy a poder realizar prácticas durante la formación?</summary>
+          <div class="respuesta"><p>Las propuestas contemplan experiencias de aprendizaje aplicado y, según el recorrido formativo, posibilidades de participación en prácticas institucionales supervisadas y dispositivos de atención en CABA, PBA y de forma virtual. Las actividades habilitadas, sus requisitos y las condiciones de participación se informarán para cada posgrado en el documento informativo.</p></div></details>
+        <details class="faq"><summary>¿Puedo incorporarme a las redes de atención de AISMP ONG?</summary>
+          <div class="respuesta"><p>Sí. Para postularte a la Red de Atención Psicológica Perinatal (RAP) o a la Red de Atención Psicológica Infantojuvenil (RAPi), debés ser profesional de la salud mental, contar con matrícula nacional argentina vigente y disponer de un seguro de responsabilidad profesional por mala praxis. Además, es necesario realizar una entrevista con una persona coordinadora de nuestro equipo, como parte del proceso de incorporación.</p></div></details>
+        <details class="faq"><summary>¿La incorporación a las redes de atención es rentada?</summary>
+          <div class="respuesta"><p>Sí. La atención profesional dentro de las redes es rentada y se realiza bajo el esquema de aranceles institucionales. La incorporación está sujeta al cumplimiento de los requisitos y a la aprobación del proceso correspondiente.</p></div></details>
+        <details class="faq"><summary>¿Voy a contar con supervisión si me incorporo a una red de atención?</summary>
+          <div class="respuesta"><p>Sí. Los dispositivos contemplan espacios de supervisión y co-visión para acompañar la práctica profesional y favorecer el análisis de las intervenciones. La frecuencia, la modalidad y las condiciones de participación se detallan en el documento informativo.</p></div></details>
+      </div>
+
+      <div class="faq-grupo">
+        <h3>Sobre los requisitos, la certificación y la inscripción</h3>
+        <details class="faq"><summary>¿Qué requisitos necesito para inscribirme?</summary>
+          <div class="respuesta"><p>La documentación solicitada incluye DNI, currículum vitae y constancia de título, analítico o regularidad académica, según corresponda. La admisión y la documentación requerida se confirmarán de acuerdo con el perfil de cada postulante y las condiciones de la cohorte 2027.</p></div></details>
+        <details class="faq"><summary>¿Qué certificación voy a recibir al finalizar?</summary>
+          <div class="respuesta"><p>Las formaciones contemplan certificaciones de participación y opciones de certificación de aprobación sujetas al cumplimiento de los requisitos académicos correspondientes. La carga horaria, el trabajo integrador final y las condiciones específicas se informan en la documentación oficial de cada posgrado para 2027.</p></div></details>
+        <details class="faq"><summary>¿Cuándo comienza la cursada 2027?</summary>
+          <div class="respuesta"><p>Ambos posgrados comenzarán en marzo de 2027. Las fechas de inicio, los cronogramas de encuentros y las actividades complementarias se informarán junto con la documentación oficial de cada formación.</p></div></details>
+        <details class="faq"><summary>¿Dónde puedo consultar los aranceles y los medios de pago?</summary>
+          <div class="respuesta"><p>Podés solicitar la información actualizada sobre matrícula, cuotas, medios de pago y posibles beneficios para la cohorte 2027 en el archivo informativo.</p></div></details>
+        <details class="faq"><summary>¿Cómo puedo recibir más información o asesoramiento?</summary>
+          <div class="respuesta"><p>Podés comunicarte con el equipo de AISMI y resolver tus dudas antes de inscribirte. Te orientaremos para que puedas elegir la formación más adecuada para tus objetivos profesionales.</p></div></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACTO ===== -->
+  <section class="seccion contacto" id="contacto">
+    <div class="contenedor">
+      <h2>Tu próximo paso profesional empieza con una elección</h2>
+      <p>Profundizá en el campo que te moviliza y seguí construyendo tu recorrido profesional con una formación especializada que integra conocimiento científico, pensamiento crítico y experiencias de aprendizaje orientadas a transformar las prácticas en salud mental.</p>
+      <p>Elegí tu posgrado y conocé nuestras propuestas académicas, las modalidades de cursada y las oportunidades de formación y práctica profesional.</p>
+      <h3 style="margin-top:32px">¿Qué formación te interesa?</h3>
+      <div class="opciones">
+        <a class="boton" href="mailto:academia.saludmentalintegral@gmail.com?subject=Consulta%3A%20Posgrado%20en%20Salud%20Mental%20Perinatal%2C%20Familias%20y%20Crianzas%202027">Salud Mental Perinatal, Familias y Crianzas</a>
+        <a class="boton" href="mailto:academia.saludmentalintegral@gmail.com?subject=Consulta%3A%20Posgrado%20en%20Desarrollo%20Integral%20de%20las%20Infancias%20y%20Cl%C3%ADnica%20de%20la%20Ni%C3%B1ez%202027">Desarrollo Integral de las Infancias y Clínica de la Niñez</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="contenedor">
+    <div>
+      <a class="marca" href="#inicio"><img src="emblema-aismi.webp" alt="" onerror="this.remove()">AISMI</a>
+      <p style="margin:10px 0 0">Academia Interdisciplinaria de Salud Mental Integral<br>En articulación con AISMP ONG.</p>
+    </div>
+    <ul>
+      <li>Correo: <a href="mailto:academia.saludmentalintegral@gmail.com">academia.saludmentalintegral@gmail.com</a></li>
+      <li>Instagram: <a href="https://www.instagram.com/aisaludmentalperinatal" target="_blank" rel="noopener">@aisaludmentalperinatal</a></li>
+    </ul>
+  </div>
+</footer>
+
+<style>.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}</style>
+</body>
+</html>
